@@ -69,6 +69,7 @@ from vyper.semantics.types import (
     TYPE_T,
     AddressT,
     BoolT,
+    BuiltinFunctionT,
     BytesM_T,
     BytesT,
     DArrayT,
@@ -105,7 +106,7 @@ from vyper.warnings import vyper_warn
 
 from ._convert import convert
 from ._convert_rules import validate_convertibility
-from ._signatures import BuiltinFunctionT, process_inputs
+from ._signatures import process_inputs
 
 SHA256_ADDRESS = 2
 SHA256_BASE_GAS = 60
